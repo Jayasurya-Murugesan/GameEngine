@@ -1,0 +1,14 @@
+C:\Users\Jayasurya\Desktop\Dev\GameEngine\GameEngine\GameEngine\bin\Debug\net8.0\GameEngine.exe
+C:\Users\Jayasurya\Desktop\Dev\GameEngine\GameEngine\GameEngine\bin\Debug\net8.0\GameEngine.deps.json
+C:\Users\Jayasurya\Desktop\Dev\GameEngine\GameEngine\GameEngine\bin\Debug\net8.0\GameEngine.runtimeconfig.json
+C:\Users\Jayasurya\Desktop\Dev\GameEngine\GameEngine\GameEngine\bin\Debug\net8.0\GameEngine.dll
+C:\Users\Jayasurya\Desktop\Dev\GameEngine\GameEngine\GameEngine\bin\Debug\net8.0\GameEngine.pdb
+C:\Users\Jayasurya\Desktop\Dev\GameEngine\GameEngine\GameEngine\obj\Debug\net8.0\GameEngine.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jayasurya\Desktop\Dev\GameEngine\GameEngine\GameEngine\obj\Debug\net8.0\GameEngine.AssemblyInfoInputs.cache
+C:\Users\Jayasurya\Desktop\Dev\GameEngine\GameEngine\GameEngine\obj\Debug\net8.0\GameEngine.AssemblyInfo.cs
+C:\Users\Jayasurya\Desktop\Dev\GameEngine\GameEngine\GameEngine\obj\Debug\net8.0\GameEngine.csproj.CoreCompileInputs.cache
+C:\Users\Jayasurya\Desktop\Dev\GameEngine\GameEngine\GameEngine\obj\Debug\net8.0\GameEngine.dll
+C:\Users\Jayasurya\Desktop\Dev\GameEngine\GameEngine\GameEngine\obj\Debug\net8.0\refint\GameEngine.dll
+C:\Users\Jayasurya\Desktop\Dev\GameEngine\GameEngine\GameEngine\obj\Debug\net8.0\GameEngine.pdb
+C:\Users\Jayasurya\Desktop\Dev\GameEngine\GameEngine\GameEngine\obj\Debug\net8.0\GameEngine.genruntimeconfig.cache
+C:\Users\Jayasurya\Desktop\Dev\GameEngine\GameEngine\GameEngine\obj\Debug\net8.0\ref\GameEngine.dll
